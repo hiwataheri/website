@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiesta de Sabor Mexicano</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: '#E63946',
+              secondary: '#F1FAEE',
+              accent: '#A8DADC',
+              dark: '#1D3557',
+              light: '#F1FAEE',
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-secondary">
+    <!-- Header Component -->
+    <custom-header></custom-header>
+    
+    <!-- Hero Section -->
+    <section class="relative h-screen overflow-hidden">
+      <div class="absolute inset-0 bg-black opacity-40"></div>
+      <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.1&auto=format&fit=crop&w=1200&q=80" alt="Mexican Food" class="w-full h-full object-cover">
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="text-center px-4">
+          <h1 class="text-5xl md:text-7xl font-bold text-white mb-6">FIESTA DE SABOR</h1>
+          <p class="text-xl md:text-2xl text-white mb-8 max-w-2xl mx-auto">Authentic Mexican flavors that dance on your taste buds</p>
+          <div class="flex gap-4 justify-center flex-wrap">
+            <a href="#menu" class="bg-primary hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold text-lg transition duration-300">Our Menu</a>
+            <a href="#reservation" class="border-2 border-white hover:bg-white hover:text-dark text-white px-8 py-3 rounded-full font-bold text-lg transition duration-300">Reservations</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Highlights Section -->
+    <section id="menu" class="py-20 bg-accent">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold mb-12 text-center text-dark">Menu Highlights</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Menu Item 1 - Street Tacos -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg menu-item">
+            <img src="https://images.pexels.com/photos/461198/pexels-photo-461198.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Street Tacos" class="w-full h-64 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold mb-2 text-primary">Street Tacos</h3>
+              <p class="text-dark mb-4">Three corn tortillas filled with your choice of carne asada, al pastor, or carnitas.</p>
+              <p class="text-xl font-bold text-dark">$12.99</p>
+            </div>
+          </div>
+          
+          <!-- Menu Item 2 - Mole Enchiladas -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg menu-item">
+            <img src="https://images.pexels.com/photos/12737656/pexels-photo-12737656.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mole Enchiladas" class="w-full h-64 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold mb-2 text-primary">Mole Enchiladas</h3>
+              <p class="text-dark mb-4">Hand-rolled corn tortillas stuffed with chicken and smothered in rich mole sauce.</p>
+              <p class="text-xl font-bold text-dark">$14.99</p>
+            </div>
+          </div>
+          
+          <!-- Menu Item 3 - Mission Burrito -->
+          <div class="bg-white rounded-lg overflow-hidden shadow-lg menu-item">
+            <img src="https://images.pexels.com/photos/8448321/pexels-photo-8448321.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Mission Burrito" class="w-full h-64 object-cover">
+            <div class="p-6">
+              <h3 class="text-2xl font-bold mb-2 text-primary">Mission Burrito</h3>
+              <p class="text-dark mb-4">Giant flour tortilla stuffed with rice, beans, meat, cheese, and all the fixings.</p>
+              <p class="text-xl font-bold text-dark">$15.99</p>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-12">
+          <button onclick="showFullMenu()" class="bg-primary hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold text-lg inline-block transition duration-300 btn-primary">
+            View Full Menu
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-white text-dark">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-6 text-primary">About Us</h2>
+          <p class="text-xl max-w-3xl mx-auto">Discover the story and passion behind Fiesta de Sabor</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.1&auto=format&fit=crop&w=1000&q=80" 
+                 alt="Our Team" class="rounded-lg shadow-xl w-full">
+          </div>
+          <div>
+            <h3 class="text-3xl font-bold mb-6 text-dark">Our Philosophy</h3>
+            <p class="text-lg mb-4">At Fiesta de Sabor, we believe in authentic Mexican cuisine prepared with love and tradition.</p>
+            <p class="text-lg mb-6">Every dish tells a story - from the street markets of Mexico City to the coasts of Yucatán.</p>
+            
+            <div class="grid grid-cols-2 gap-6 mt-8">
+              <div class="text-center">
+                <div class="text-3xl font-bold text-primary mb-2">25+</div>
+                <div class="text-dark">Years Experience</div>
+              </div>
+              <div class="text-center">
+                <div class="text-3xl font-bold text-primary mb-2">50+</div>
+                <div class="text-dark">Traditional Dishes</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-dark text-white">
+      <div class="container mx-auto px-4">
+        <h2 class="text-4xl font-bold mb-12 text-center text-primary">What Our Guests Say</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Testimonial 1 -->
+          <div class="bg-white text-dark p-6 rounded-lg">
+            <div class="flex items-center mb-4">
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500"></i>
+            </div>
+            <p class="italic mb-4">"The best Mexican food I've had outside of Mexico City! The flavors are incredible and the margaritas are perfection."</p>
+            <p class="font-bold">- Maria G.</p>
+          </div>
+          
+          <!-- Testimonial 2 -->
+          <div class="bg-white text-dark p-6 rounded-lg">
+            <div class="flex items-center mb-4">
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500"></i>
+            </div>
+            <p class="italic mb-4">"Every dish is made with love and authenticity. The carnitas tacos are my absolute favorite!"</p>
+            <p class="font-bold">- James R.</p>
+          </div>
+          
+          <!-- Testimonial 3 -->
+          <div class="bg-white text-dark p-6 rounded-lg">
+            <div class="flex items-center mb-4">
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500 mr-1"></i>
+              <i data-feather="star" class="text-yellow-500"></i>
+            </div>
+            <p class="italic mb-4">"The atmosphere is lively and the service is excellent. We come back every week for taco Tuesday!"</p>
+            <p class="font-bold">- Sarah L.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-accent">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-16">
+          <h2 class="text-4xl font-bold mb-6 text-dark">Contact</h2>
+          <p class="text-xl max-w-3xl mx-auto">We'd love to hear from you</p>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+          <div>
+            <h3 class="text-2xl font-bold mb-6 text-dark">Contact Information</h3>
+            
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-primary rounded-full p-3 mr-4">
+                  <i data-feather="map-pin" class="text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Address</h4>
+                  <p class="text-dark">123 Calle de Sabor<br>Ciudad del Gusto, MX 12345</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary rounded-full p-3 mr-4">
+                  <i data-feather="phone" class="text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Phone</h4>
+                  <p class="text-dark">(123) 456-7890</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary rounded-full p-3 mr-4">
+                  <i data-feather="mail" class="text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Email</h4>
+                  <p class="text-dark">info@fiestadesabor.com</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary rounded-full p-3 mr-4">
+                  <i data-feather="clock" class="text-white"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-lg mb-1">Opening Hours</h4>
+                  <p class="text-dark">
+                    Monday - Thursday: 11:00 - 22:00<br>
+                    Friday - Saturday: 11:00 - 23:00<br>
+                    Sunday: 12:00 - 21:00
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="bg-white rounded-lg shadow-lg p-8">
+            <h3 class="text-2xl font-bold mb-6 text-dark">Send Message</h3>
+            <form class="space-y-6">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <input type="text" placeholder="First Name" class="px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+                <input type="text" placeholder="Last Name" class="px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+              </div>
+              <input type="email" placeholder="Email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+              <input type="tel" placeholder="Phone" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary">
+              <textarea placeholder="Your Message" rows="5" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:border-primary"></textarea>
+              <button type="submit" class="bg-primary hover:bg-red-700 text-white px-8 py-3 rounded-full font-bold text-lg transition duration-300 w-full">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section id="reservation" class="py-20 bg-primary text-white">
+      <div class="container mx-auto px-4">
+        <div class="max-w-4xl mx-auto text-center">
+          <h2 class="text-4xl font-bold mb-6">Make a Reservation</h2>
+          <p class="text-xl mb-8">Join us for an unforgettable dining experience. Reserve your table today!</p>
+          <form class="grid grid-cols-1 md:grid-cols-2 gap-6 text-dark">
+            <input type="text" placeholder="Full Name" class="px-4 py-3 rounded-lg">
+            <input type="email" placeholder="Email" class="px-4 py-3 rounded-lg">
+            <input type="tel" placeholder="Phone Number" class="px-4 py-3 rounded-lg">
+            <input type="date" class="px-4 py-3 rounded-lg">
+            <select class="px-4 py-3 rounded-lg">
+              <option>Number of Guests</option>
+              <option>1-2</option>
+              <option>3-4</option>
+              <option>5-6</option>
+              <option>7+</option>
+            </select>
+            <select class="px-4 py-3 rounded-lg">
+              <option>Time</option>
+              <option>11:00 AM</option>
+              <option>12:00 PM</option>
+              <option>1:00 PM</option>
+              <option>5:00 PM</option>
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+            </select>
+            <button type="submit" class="md:col-span-2 bg-dark hover:bg-gray-800 text-white px-8 py-3 rounded-full font-bold text-lg transition duration-300">Book Table</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer Component -->
+    <custom-footer></custom-footer>
+
+    <!-- Scripts -->
+    <script src="components/header.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+      // Feather Icons after loading
+      document.addEventListener('DOMContentLoaded', function() {
+        setTimeout(() => {
+          feather.replace();
+        }, 100);
+      });
+    </script>
+</body>
+</html>
